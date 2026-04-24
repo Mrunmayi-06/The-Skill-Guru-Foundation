@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFlow | Streamline Your Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-bracket">{</span>dev<span class="logo-accent">flow</span><span class="logo-bracket">}</span>
+            </div>
+
+            <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How it Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li class="nav-cta"><a href="#signup" class="btn btn-primary">Get Started</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-eyebrow">
+                <span class="eyebrow-dot"></span>
+                <span>Now in public beta — free for teams under 5</span>
+            </div>
+            <div class="hero-content">
+                <h1>
+                    Ship code at the<br>
+                    <em>speed of thought.</em>
+                </h1>
+                <p>The project management layer for development teams. Connect your repos, squash bugs faster, and keep every sprint on track — without the bloated dashboards.</p>
+                <div class="hero-buttons">
+                    <a href="#signup" class="btn btn-primary">Start Free Trial</a>
+                    <a href="#demo" class="btn btn-ghost">
+                        <span class="play-icon">▶</span> Watch Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="terminal-window">
+                    <div class="terminal-bar">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                        <span class="terminal-title">devflow — bash</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="t-green">✔</span> <span class="t-muted">Linked PR #142 to</span> <span class="t-white">TASK-88</span></p>
+                        <p><span class="t-green">✔</span> <span class="t-muted">Sprint velocity</span> <span class="t-accent">+18%</span> <span class="t-muted">this week</span></p>
+                        <p><span class="t-yellow">⟳</span> <span class="t-muted">Deploying to</span> <span class="t-white">production</span><span class="t-muted">...</span></p>
+                        <p class="cursor-line"><span class="t-accent">$</span> <span class="cursor-blink">_</span></p>
+                    </div>
+                </div>
+
+                <div class="stat-chips">
+                    <div class="chip">
+                        <span class="chip-val">12ms</span>
+                        <span class="chip-label">avg sync time</span>
+                    </div>
+                    <div class="chip chip-accent">
+                        <span class="chip-val">4.2×</span>
+                        <span class="chip-label">faster deploys</span>
+                    </div>
+                    <div class="chip">
+                        <span class="chip-val">99.9%</span>
+                        <span class="chip-label">uptime SLA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-logos">
+                <p>Loved by engineers at</p>
+                <div class="logo-row">
+                    <span>Stripe</span>
+                    <span>Vercel</span>
+                    <span>Linear</span>
+                    <span>Supabase</span>
+                    <span>Figma</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section id="features" class="features">
+            <div class="section-header">
+                <span class="section-label">Features</span>
+                <h2>Built different,<br><em>on purpose.</em></h2>
+                <p>Every tool in DevFlow was designed to cut friction — not add it.</p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card feature-card--large">
+                    <div class="feature-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="feature-icon"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    </div>
+                    <h3>GitHub Integration</h3>
+                    <p>Commits, branches, and pull requests automatically surface in your tasks. No manual linking, no context switching. Your code tells the story.</p>
+                    <span class="feature-tag">git sync</span>
+                    <span class="feature-tag">auto-link</span>
+                    <span class="feature-tag">PR reviews</span>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="feature-icon"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M17.5 14v7m-3.5-3.5H21"/></svg>
+                    </div>
+                    <h3>Agile Workflows</h3>
+                    <p>Kanban, sprints, and backlogs designed for teams that actually ship.</p>
+                    <span class="feature-tag">sprints</span>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="feature-icon"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3>Real-time Collab</h3>
+                    <p>Review code snippets, share updates, and deploy — right inside DevFlow.</p>
+                    <span class="feature-tag">live cursors</span>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="feature-icon"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    </div>
+                    <h3>Velocity Metrics</h3>
+                    <p>Track burndown charts, cycle time, and deployment frequency automatically.</p>
+                    <span class="feature-tag">analytics</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section id="how-it-works" class="how-it-works">
+            <div class="section-header">
+                <span class="section-label">How it works</span>
+                <h2>Up and running<br><em>in minutes.</em></h2>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <h3>Connect your repo</h3>
+                        <p>Authorize DevFlow on GitHub, GitLab, or Bitbucket. We sync your branches and PRs instantly.</p>
+                    </div>
+                </div>
+                <div class="step-divider"></div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <h3>Create your first sprint</h3>
+                        <p>Import issues, assign tasks, and set your sprint velocity. Boards auto-populate from your backlog.</p>
+                    </div>
+                </div>
+                <div class="step-divider"></div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <h3>Ship with confidence</h3>
+                        <p>DevFlow flags blockers, celebrates merges, and keeps your whole team aligned without a standup.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section id="pricing" class="pricing">
+            <div class="section-header">
+                <span class="section-label">Pricing</span>
+                <h2>Simple pricing,<br><em>no surprises.</em></h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <span class="plan-name">Starter</span>
+                    <div class="plan-price"><span class="price-num">$0</span><span class="price-per">/mo</span></div>
+                    <p class="plan-desc">Perfect for small teams and indie developers just getting started.</p>
+                    <ul class="plan-features">
+                        <li>Up to 5 seats</li>
+                        <li>2 active projects</li>
+                        <li>GitHub integration</li>
+                        <li>Community support</li>
+                    </ul>
+                    <a href="#signup" class="btn btn-ghost btn-full">Get Started Free</a>
+                </div>
+
+                <div class="pricing-card pricing-card--featured">
+                    <span class="plan-badge">Most Popular</span>
+                    <span class="plan-name">Pro</span>
+                    <div class="plan-price"><span class="price-num">$18</span><span class="price-per">/seat/mo</span></div>
+                    <p class="plan-desc">For high-velocity teams that need full power and analytics.</p>
+                    <ul class="plan-features">
+                        <li>Unlimited seats</li>
+                        <li>Unlimited projects</li>
+                        <li>All Git integrations</li>
+                        <li>Sprint analytics</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="#signup" class="btn btn-primary btn-full">Start 14-day Trial</a>
+                </div>
+
+                <div class="pricing-card">
+                    <span class="plan-name">Enterprise</span>
+                    <div class="plan-price"><span class="price-num">Custom</span></div>
+                    <p class="plan-desc">SSO, audit logs, SLA guarantees, and a dedicated success manager.</p>
+                    <ul class="plan-features">
+                        <li>Everything in Pro</li>
+                        <li>SSO & SCIM</li>
+                        <li>Audit logs</li>
+                        <li>Custom SLA</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                    <a href="#signup" class="btn btn-ghost btn-full">Talk to Sales</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to move faster?</h2>
+                <p>Join over 12,000 developers who ship with DevFlow every day.</p>
+                <a href="#signup" class="btn btn-primary">Start Your Free Trial</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <span class="logo-bracket">{</span>dev<span class="logo-accent">flow</span><span class="logo-bracket">}</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Changelog</a>
+                <a href="#">Docs</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 DevFlow Inc. Built for developers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
